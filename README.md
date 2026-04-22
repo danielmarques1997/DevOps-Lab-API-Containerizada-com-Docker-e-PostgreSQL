@@ -1,0 +1,2 @@
+# DevOps-Lab-API-Containerizada-com-Docker-e-PostgreSQL
+Projeto prático desenvolvido para simular um ambiente corporativo real, aplicando conceitos fundamentais de DevOps e infraestrutura moderna. • Containerização completa da aplicação utilizando Docker • Configuração e integração de banco de dados PostgreSQL em container separado • Separação de serviços seguindo boas práticas de microsserviços •
